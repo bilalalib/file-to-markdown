@@ -32,7 +32,7 @@ export default function App() {
     formData.append('generate_toc', options.generateToc);
 
     try {
-      const response = await fetch('http://localhost:8000/api/convert', {
+      const response = await fetch('https://file-to-markdown-blk0.onrender.com/api/convert', {
         method: 'POST',
         body: formData,
       });
