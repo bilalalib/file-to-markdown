@@ -40,7 +40,7 @@ The system bypasses the need for custom parsing scripts by providing a streamlin
 
 ### Github Configuration
 ```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/file-to-markdown.git
+git clone https://github.com/bilalalib/file-to-markdown.git
 cd file-to-markdown
 ```
 
